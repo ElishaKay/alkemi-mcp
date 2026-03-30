@@ -106,6 +106,10 @@ If you want to specify a specific product that the MCP Server should use, you ca
 }
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/alkemiai-alkemi-mcp).
+
 ## Development
 
 Install dependencies:
